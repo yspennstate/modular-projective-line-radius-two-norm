@@ -2,7 +2,7 @@
 
 Zenodo: [doi:10.5281/zenodo.24530531](https://doi.org/10.5281/zenodo.24530531) (all versions).
 
-`main.tex` and `main.pdf`: the paper. For every prime p it determines the largest norm of
+`main.tex` and [`main.pdf`](main.pdf): the paper. For every prime p it determines the largest norm of
 A_p = pi(S) + pi(R) + pi(R^-1) on vectors supported in one radius-two ball of the Schreier graph of
 PSL_2(Z) acting on P^1(F_p): 3 for p = 2, 3, 5, 7; sqrt(beta) = 2.90782... for p = 13; and
 sqrt(alpha) = 2.890889... for every other prime, attained only at the centre 1.
